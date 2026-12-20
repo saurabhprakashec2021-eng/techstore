@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechStore</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>TechStore Product Management</h1>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2 id="heading">Add product</h2>
+        <form id="form">
+          <input type="hidden" id="id" />
+
+          <label>
+            Name
+            <input id="name" required maxlength="100" />
+          </label>
+
+          <label>
+            Description
+            <textarea id="description"></textarea>
+          </label>
+
+          <div class="grid">
+            <label>
+              Price (INR)
+              <input id="price" type="number" min="0" step=".01" required />
+            </label>
+
+            <label>
+              Quantity
+              <input id="quantity" type="number" min="0" value="0" required />
+            </label>
+          </div>
+
+          <button id="save">Add product</button>
+          <button type="button" id="cancel" hidden>Cancel</button>
+          <p id="message"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Products <button type="button" id="refresh">Refresh</button></h2>
+        <p id="status">Loading…</p>
+        <div id="products" class="products"></div>
+      </section>
+    </main>
+
+    <footer>TechStore Docker training project</footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
